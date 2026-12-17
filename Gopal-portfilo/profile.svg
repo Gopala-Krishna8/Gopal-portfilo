@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)"/>
+  <circle cx="200" cy="200" r="145" fill="none" stroke="url(#accentGrad)" stroke-width="4" stroke-dasharray="10 8" opacity="0.5"/>
+  <!-- Shoulders -->
+  <path d="M90 360 C90 275, 310 275, 310 360 Z" fill="url(#accentGrad)"/>
+  <!-- Neck -->
+  <rect x="175" y="235" width="50" height="45" rx="12" fill="#e2e8f0"/>
+  <!-- Head -->
+  <circle cx="200" cy="170" r="72" fill="#f8fafc"/>
+  <!-- Stylized Hair -->
+  <path d="M128 165 C128 105, 272 105, 272 165 C255 135, 145 135, 128 165 Z" fill="#0f172a"/>
+  <!-- Glasses / Tech vibe -->
+  <rect x="158" y="158" width="32" height="20" rx="6" fill="none" stroke="#0f172a" stroke-width="4"/>
+  <rect x="210" y="158" width="32" height="20" rx="6" fill="none" stroke="#0f172a" stroke-width="4"/>
+  <line x1="190" y1="168" x2="210" y2="168" stroke="#0f172a" stroke-width="4"/>
+  <!-- Smile -->
+  <path d="M180 202 Q200 220 220 202" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <!-- Code badge -->
+  <rect x="268" y="280" width="96" height="40" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="316" y="306" font-family="monospace" font-size="18" font-weight="bold" fill="#38bdf8" text-anchor="middle">&lt;/&gt; DEV</text>
+</svg>
